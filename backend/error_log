@@ -1,0 +1,13 @@
+[03-Mar-2018 22:20:11 America/New_York] PHP Warning:  Illegal string offset 'orig' in /home/thelqpml/education.thelifetracking.com/db.php on line 1543
+[03-Mar-2018 22:20:11 America/New_York] PHP Warning:  Illegal string offset 'type' in /home/thelqpml/education.thelifetracking.com/db.php on line 1528
+[03-Mar-2018 22:20:11 America/New_York] PHP Warning:  Illegal string offset 'length' in /home/thelqpml/education.thelifetracking.com/db.php on line 1530
+[03-Mar-2018 22:20:11 America/New_York] PHP Warning:  Illegal string offset 'length' in /home/thelqpml/education.thelifetracking.com/db.php on line 1530
+[03-Mar-2018 22:20:11 America/New_York] PHP Warning:  Illegal string offset 'collation' in /home/thelqpml/education.thelifetracking.com/db.php on line 1530
+[03-Mar-2018 22:20:11 America/New_York] PHP Warning:  Illegal string offset 'unsigned' in /home/thelqpml/education.thelifetracking.com/db.php on line 1530
+[03-Mar-2018 22:20:11 America/New_York] PHP Warning:  Illegal string offset 'on_delete' in /home/thelqpml/education.thelifetracking.com/db.php on line 1530
+[03-Mar-2018 22:20:11 America/New_York] PHP Warning:  Illegal string offset 'null' in /home/thelqpml/education.thelifetracking.com/db.php on line 1545
+[03-Mar-2018 22:20:11 America/New_York] PHP Warning:  Illegal string offset 'auto_increment' in /home/thelqpml/education.thelifetracking.com/db.php on line 1545
+[03-Mar-2018 22:20:11 America/New_York] PHP Warning:  Illegal string offset 'has_default' in /home/thelqpml/education.thelifetracking.com/db.php on line 1547
+[03-Mar-2018 22:20:11 America/New_York] PHP Warning:  Illegal string offset 'default' in /home/thelqpml/education.thelifetracking.com/db.php on line 1547
+[03-Mar-2018 22:20:11 America/New_York] PHP Warning:  Illegal string offset 'comment' in /home/thelqpml/education.thelifetracking.com/db.php on line 1548
+[03-Mar-2018 22:20:11 America/New_York] PHP Warning:  Invalid argument supplied for foreach() in /home/thelqpml/education.thelifetracking.com/db.php on line 1658
