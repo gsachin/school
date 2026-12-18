@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/noticeboardItemId"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="4dp"
+    android:layout_marginLeft="8dp"
+    android:layout_marginRight="8dp"
+    android:layout_marginTop="4dp"
+    android:paddingBottom="0dp"
+    android:paddingLeft="0dp"
+    android:paddingRight="0dp"
+    android:paddingTop="0dp">
+    <!--android:background="@color/noticeboarditem_bg2"-->
+    <TextView
+        android:id="@+id/feedbackDateId"
+        android:layout_width="wrap_content"
+        android:paddingLeft="5dp"
+        android:layout_height="30dp"
+        android:text="20-12-2017"
+        android:textColor="@color/white"
+        android:textSize="13sp"
+        android:gravity="left|center"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/feedbackItemdescId1"
+        android:layout_width="0dp"
+        android:layout_height="30dp"
+        android:gravity="left|center"
+        android:paddingLeft="25dp"
+        android:text="LOREM IPSUM DUMMY TEXT"
+        android:textColor="@android:color/white"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@+id/feedbackDateId"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/feedbackDateId"
+        app:layout_constraintTop_toTopOf="@+id/feedbackDateId" />
+
+    <TextView
+        android:id="@+id/feedbackItemdescId2"
+        android:layout_width="0dp"
+        android:layout_height="30dp"
+        android:background="@drawable/whitebackgourd"
+        android:gravity="left|center"
+        android:paddingLeft="5dp"
+        android:text="HAPPY DIWALI"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="@+id/feedbackItemdescId1"
+        app:layout_constraintStart_toStartOf="@+id/feedbackDateId"
+        app:layout_constraintTop_toBottomOf="@+id/feedbackItemdescId1" />
+</android.support.constraint.ConstraintLayout>

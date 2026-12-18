@@ -1,0 +1,16 @@
+apply plugin: 'com.android.library'
+
+android {
+    compileSdkVersion 22
+    buildToolsVersion '27.0.2'
+
+    sourceSets {
+        main {
+            manifest.srcFile 'AndroidManifest.xml'
+            java.srcDirs = ['src','com.schools.myappplication']
+            res.srcDirs = ['res']
+            assets.srcDir("assets")
+        }
+    }
+}
+

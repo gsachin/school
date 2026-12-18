@@ -1,0 +1,9 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/sachingupta/androidschoolapp2/library/AndroidManifest.xml:1:1-3:12
+INJECTED from /Users/sachingupta/androidschoolapp2/library/AndroidManifest.xml:1:1-3:12
+INJECTED from /Users/sachingupta/androidschoolapp2/library/AndroidManifest.xml:1:1-3:12
+	package
+		ADDED from /Users/sachingupta/androidschoolapp2/library/AndroidManifest.xml:1:11-46
+		INJECTED from /Users/sachingupta/androidschoolapp2/library/AndroidManifest.xml
+		INJECTED from /Users/sachingupta/androidschoolapp2/library/AndroidManifest.xml

@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background"
+    tools:context="com.schools.myapplication.Activities.ExamCalendarActivity">
+
+    <TextView
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/back"
+        android:id="@+id/dummy"/>
+    <!--<ScrollView-->
+        <!--android:layout_width="fill_parent"-->
+        <!--android:layout_height="fill_parent"-->
+        <!--android:scrollbars="none"-->
+        <!--android:layout_weight="1">-->
+    <!--<TableLayout-->
+        <!--android:layout_width="fill_parent"-->
+        <!--android:layout_height="wrap_content"-->
+        <!--app:layout_constraintTop_toBottomOf="@+id/dummy"-->
+        <!--android:background="@drawable/rounded_corners"-->
+        <!--android:layout_margin="5dp"-->
+        <!--android:id="@+id/exstudentDetails"-->
+        <!--android:visibility="gone">-->
+        <!--<TextView-->
+            <!--android:layout_width="fill_parent"-->
+            <!--android:layout_height="wrap_content"-->
+            <!--android:text="Name:"-->
+            <!--android:textStyle="bold"-->
+            <!--android:textSize="16sp"-->
+            <!--android:padding="5dp"-->
+            <!--android:id="@+id/exstudent_name"/>-->
+
+        <!--<TextView-->
+            <!--android:layout_width="fill_parent"-->
+            <!--android:layout_height="wrap_content"-->
+            <!--android:padding="5dp"-->
+            <!--android:textSize="16sp"-->
+            <!--android:textStyle="bold"-->
+            <!--android:text="Class:"-->
+            <!--app:layout_constraintTop_toBottomOf="@+id/exstudent_name"-->
+            <!--android:id="@+id/exstudent_class"/>-->
+
+        <!--<TextView-->
+            <!--android:layout_width="fill_parent"-->
+            <!--android:layout_height="wrap_content"-->
+            <!--android:padding="5dp"-->
+            <!--android:textSize="16sp"-->
+            <!--android:textStyle="bold"-->
+            <!--android:text="Section:"-->
+            <!--app:layout_constraintTop_toBottomOf="@+id/exstudent_class"-->
+            <!--android:id="@+id/exstudent_section"/>-->
+
+    <!--</TableLayout>-->
+    <!--</ScrollView>-->
+    <!--<TextView-->
+        <!--android:id="@+id/spinnerLabel"-->
+        <!--android:layout_width="fill_parent"-->
+        <!--android:layout_height="wrap_content"-->
+        <!--android:layout_marginTop="5dp"-->
+        <!--android:text="Select Exam"-->
+        <!--android:textSize="16sp"-->
+        <!--app:layout_constraintTop_toBottomOf="@+id/exstudentDetails"-->
+        <!--tools:layout_editor_absoluteX="5dp" />-->
+
+    <!--<TableLayout-->
+        <!--android:id="@+id/spinnerLayout"-->
+        <!--android:layout_width="match_parent"-->
+        <!--android:layout_height="wrap_content"-->
+        <!--android:background="@drawable/back"-->
+        <!--app:layout_constraintTop_toBottomOf="@+id/spinnerLabel"-->
+        <!--tools:layout_editor_absoluteX="5dp">-->
+
+        <!--<Spinner-->
+            <!--android:id="@+id/examSpinner"-->
+            <!--style="@style/Widget.AppCompat.DropDownItem.Spinner"-->
+            <!--android:layout_width="match_parent"-->
+            <!--android:layout_height="wrap_content"-->
+            <!--android:background="@drawable/back" />-->
+    <!--</TableLayout>-->
+    <TableLayout
+        android:id="@+id/spinnerLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:background="@drawable/spinner_bg"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:layout_margin="5dp"
+            android:background="@color/holiday">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:text="@string/select_exam"
+                android:textStyle="bold"
+                android:textAllCaps="true"
+                android:textColor="@color/white" />
+
+
+            <TableLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:background="@drawable/spinner_bg">
+
+                <Spinner
+                    android:id="@+id/examSpinner"
+                    style="@style/Widget.AppCompat.DropDownItem.Spinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp" />
+            </TableLayout>
+
+
+        </TableRow>
+    </TableLayout>
+
+    <ListView
+        android:id="@+id/examcalendar_listview"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="5dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginStart="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/spinnerLayout">
+
+    </ListView>
+
+</android.support.constraint.ConstraintLayout>

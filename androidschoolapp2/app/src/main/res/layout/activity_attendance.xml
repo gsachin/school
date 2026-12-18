@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingTop="20dp"
+    android:background="@color/black"
+    tools:context="com.schools.myapplication.Activities.AttendanceActivity">
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/attendanceLogo"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/calendar_view"
+        android:background="@drawable/logotransperent_small"
+        android:visibility="gone"/>
+
+
+    <com.stacktips.view.CustomCalendarView
+        android:id="@+id/calendar_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/black"
+        app:calendarBackgroundColor="@color/black"
+        app:calendarTitleTextColor="@color/white"
+        app:currentDayOfMonthColor="@color/blue"
+        app:dayOfMonthTextColor="@color/white"
+        app:dayOfWeekTextColor="@color/white"
+        app:disabledDayBackgroundColor="@color/off_white"
+        app:disabledDayTextColor="@color/grey"
+        app:selectedDayBackgroundColor="@color/blue"
+        app:titleLayoutBackgroundColor="@color/black"
+        app:weekLayoutBackgroundColor="@color/black" />
+
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stretchColumns="*"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingLeft="5dp"
+            android:layout_marginLeft="5dp"
+            android:textStyle="bold"
+            android:visibility="gone"
+            android:text="MONTH: 80%"
+            android:textColor="@color/white" />
+
+        <TableRow android:padding="10dp"
+            android:layout_width="wrap_content">
+
+            <Button
+                android:layout_width="0dp"
+                android:layout_height="25dp"
+                android:layout_weight="1"
+                android:layout_marginRight="5dp"
+                android:background="@color/present"
+                android:textColor="@color/white"
+                android:textSize="12sp"
+                android:onClick="refreshAttendanceCalendar"
+                android:tag="0"
+                android:text="Present"
+                android:textAllCaps="true" />
+
+            <Button
+                android:layout_width="0dp"
+                android:layout_height="25dp"
+                android:layout_weight="1"
+                android:layout_marginRight="5dp"
+                android:background="@color/absent"
+                android:textSize="12sp"
+                android:onClick="refreshAttendanceCalendar"
+                android:tag="1"
+                android:text="Absent"
+                android:textAllCaps="true" />
+
+            <Button
+                android:layout_width="0dp"
+                android:layout_height="25dp"
+                android:layout_weight="1"
+                android:layout_marginRight="5dp"
+                android:background="@color/leave"
+                android:textSize="12sp"
+                android:onClick="refreshAttendanceCalendar"
+                android:tag="5"
+                android:text="Leave"
+                android:textAllCaps="true" />
+
+            <Button
+                android:layout_width="0dp"
+                android:layout_height="25dp"
+                android:layout_weight="1"
+                android:background="@color/holiday"
+                android:textSize="12sp"
+                android:onClick="refreshAttendanceCalendar"
+                android:tag="2"
+                android:text="Holiday"
+                android:textAllCaps="true" />
+
+        </TableRow>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingLeft="5dp"
+            android:layout_marginLeft="5dp"
+            android:textStyle="bold"
+            android:text="SESSION: 70%"
+            android:visibility="gone"
+            android:textColor="@color/white" />
+
+        <TableRow android:padding="10dp"
+            android:layout_width="wrap_content"
+            android:visibility="gone"
+            >
+
+            <Button
+                android:layout_width="0dp"
+                android:layout_height="25dp"
+                android:layout_weight="1"
+                android:layout_marginRight="5dp"
+                android:background="@color/present"
+                android:textSize="12sp"
+                android:onClick="refreshAttendanceCalendar"
+                android:tag="0"
+                android:text="Present"
+                android:textAllCaps="true" />
+
+            <Button
+                android:layout_width="0dp"
+                android:layout_height="25dp"
+                android:layout_weight="1"
+                android:layout_marginRight="5dp"
+                android:background="@color/absent"
+                android:textSize="12sp"
+                android:onClick="refreshAttendanceCalendar"
+                android:tag="1"
+                android:text="Absent"
+                android:textAllCaps="true" />
+
+            <Button
+                android:layout_width="0dp"
+                android:layout_height="25dp"
+                android:layout_weight="1"
+                android:layout_marginRight="5dp"
+                android:background="@color/leave"
+                android:textSize="12sp"
+                android:onClick="refreshAttendanceCalendar"
+                android:tag="5"
+                android:text="Leave"
+                android:textAllCaps="true" />
+
+            <Button
+                android:layout_width="0dp"
+                android:layout_height="25dp"
+                android:layout_weight="1"
+                android:background="@color/holiday"
+                android:textSize="12sp"
+                android:onClick="refreshAttendanceCalendar"
+                android:tag="2"
+                android:text="Holiday"
+                android:textAllCaps="true" />
+
+        </TableRow>
+
+    </TableLayout>
+
+
+</android.support.constraint.ConstraintLayout>
